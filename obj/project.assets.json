@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/jc/Documents/BYU-I/17th Semester/CSE325/ConnectFour/ConnectFour.csproj",
+      "projectUniqueName": "/Users/jc/Documents/BYU-I/17th Semester/CSE325/ConnectFour/ConnectFour/ConnectFour.csproj",
       "projectName": "ConnectFour",
-      "projectPath": "/Users/jc/Documents/BYU-I/17th Semester/CSE325/ConnectFour/ConnectFour.csproj",
+      "projectPath": "/Users/jc/Documents/BYU-I/17th Semester/CSE325/ConnectFour/ConnectFour/ConnectFour.csproj",
       "packagesPath": "/Users/jc/.nuget/packages/",
-      "outputPath": "/Users/jc/Documents/BYU-I/17th Semester/CSE325/ConnectFour/obj/",
+      "outputPath": "/Users/jc/Documents/BYU-I/17th Semester/CSE325/ConnectFour/ConnectFour/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/jc/.nuget/NuGet/NuGet.Config"

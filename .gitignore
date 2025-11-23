@@ -1,12 +1,2 @@
-.DS_Store
-settings/
 *.log   
-*.xlsx
-*.docx
-*.zip
-*.csv
-*.tmp
-module_cache/
-.vscode/
-node_modules/
 .env
